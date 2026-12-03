@@ -481,7 +481,3 @@ Nemotron-Personas-Korea는 실제 설문이나 관찰 데이터가 아닌 LLM �
 - Kim, H., et al. (2026). Nemotron-Personas-Korea. NVIDIA.
 - McInnes, L., et al. (2018). UMAP: Uniform Manifold Approximation and Projection. *arXiv:1802.03426*.
 - Campello, R. J. G. B., et al. (2013). Density-Based Clustering Based on Hierarchical Density Estimates. *ECML PKDD 2013*.
-
----
-
-*본 연구의 데이터 분석 코드 작성에 Claude (Anthropic)를 보조 도구로 활용하였다.*

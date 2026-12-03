@@ -82,5 +82,4 @@ pip install -r requirements.txt
 
 ## Acknowledgements
 
-본 연구의 데이터 분석 코드 작성에 Claude (Anthropic)를 보조 도구로 활용하였다.
 데이터셋: NVIDIA Nemotron-Personas-Korea (Hyunwoo Kim et al., 2026)
